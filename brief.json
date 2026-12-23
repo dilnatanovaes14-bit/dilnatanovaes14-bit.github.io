@@ -1,0 +1,83 @@
+﻿{
+    "nome":  "SDTEC Câmeras e Automação",
+    "slug":  "sdtec",
+    "negocio":  "Soluções de segurança tecnológica, câmeras de monitoramento, controle de acesso, alarmes, cerca elétrica, automação e cabeamento estruturado.",
+    "publico":  "Empresas, condomínios e residências em Salvador e região; atuação informada no site também em Bahia e Sergipe.",
+    "idioma":  "pt-BR",
+    "identidade":  {
+                       "cores":  {
+                                     "fundo":  "#06131D",
+                                     "texto":  "#F4F7F8",
+                                     "acento":  "#27B8E8"
+                                 },
+                       "fontes":  {
+                                      "titulo":  "Instrument Serif",
+                                      "texto":  "Manrope"
+                                  },
+                       "clima":  [
+                                     "tecnológico",
+                                     "sóbrio",
+                                     "confiável"
+                                 ],
+                       "tema":  "escuro"
+                   },
+    "logo":  "assets/logo.png (logo transparente baixado do site atual)",
+    "copy":  {
+                 "frase_abertura":  "Tecnologia que protege, para sua tranquilidade todos os dias.",
+                 "diferenciais":  [
+                                      "projetos sob medida",
+                                      "instalação e manutenção",
+                                      "câmeras e monitoramento",
+                                      "controle de acesso",
+                                      "automação e cabeamento estruturado",
+                                      "showroom em Salvador"
+                                  ],
+                 "textos_prontos":  "Conteúdo factual levantado no site público sdtec.net.br; revisar com o responsável antes da publicação.",
+                 "depoimentos_reais":  [
+
+                                       ]
+             },
+    "referencias":  [
+                        "https://sdtec.net.br/",
+                        "https://sdtec.net.br/servicos-sdtec",
+                        "https://sdtec.net.br/clientes",
+                        "https://sdtec.net.br/contato"
+                    ],
+    "whatsapp":  {
+                     "numero":  "5571985036160",
+                     "alternativo":  "5571996770259",
+                     "mensagem":  "Olá! Gostaria de conversar sobre uma solução de segurança para meu projeto."
+                 },
+    "email_contato":  "Não aplicável: contato somente por WhatsApp, conforme aprovado",
+    "endereco":  "BR 324, km 12 - Posto Shell, loja 05, CEP 41311-266, Salvador - BA",
+    "horario":  "Todos os dias, 08:00 às 17:00 (conforme página de contato)",
+    "redes":  [
+                  "https://www.instagram.com/sdtec.camerasdeseguranca/",
+                  "https://www.facebook.com/sdteccamerasdeseguranca/",
+                  "https://www.youtube.com/@SDTEC-cameras-controledeacesso"
+              ],
+    "secoes":  [
+                   "Home: abertura cinematográfica com sequência de fotos, sobre, serviços e portfólio completo",
+                   "Serviços: câmeras, controle de acesso, alarmes, cerca elétrica, automação e cabeamento",
+                   "Clientes: marcas de empresas e imagens de condomínios apresentadas no site original",
+                   "Contato: showroom, localização, horários, dois telefones e WhatsApp"
+               ],
+    "conceito":  "Quatro páginas próprias preservam a navegação do site SDTEC; a Home conduz pelas imagens do portfólio e cada página mantém suas mídias originais com transições, efeitos de foco e movimentos suaves.",
+    "midia":  {
+                  "fotos":  "51 URLs únicas de imagem do site original baixadas; referências por página registradas em assets/media/manifest.json",
+                  "video":  "Sem vídeo gerado; abertura usa sequência de fotos locais acompanhando a rolagem",
+                  "logo":  "assets/logo.png, logo transparente do site atual"
+              },
+    "modelos":  {
+                    "video":  "Não usado",
+                    "imagem":  "Não usado"
+                },
+    "status":  {
+                   "email_destinatario":  "não aplicável; contato somente pelo WhatsApp",
+                   "reuso_de_midia":  "aprovado",
+                   "aprovacao_conceito_e_custo":  "aprovado; sem geração paga",
+                   "publicacao":  "prévia local",
+                   "estrutura":  "quatro páginas separadas com header compartilhado",
+                   "animacoes":  "hover, revelação ao rolar e sequência de fotos vinculada à rolagem; respeita movimento reduzido"
+               }
+}

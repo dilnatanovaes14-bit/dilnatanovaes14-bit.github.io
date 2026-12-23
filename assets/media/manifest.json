@@ -1,0 +1,406 @@
+﻿{
+    "home":  [
+                 {
+                     "arquivo":  "assets/media/home/c14fc91edde34065a9aabb85bbf314c0.png",
+                     "alt":  "SDTEC - LOGO 3D - SEM FUNDO.png",
+                     "titulo":  "SDTEC - LOGO 3D - SEM FUNDO.png",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/c14fc91edde34065a9aabb85bbf314c0.png"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/3d500ad39cb8440fb0dede86b5601861.jpg",
+                     "alt":  "WhatsApp Image 2026-02-28 at 12.59.00.jpeg",
+                     "titulo":  "WhatsApp Image 2026-02-28 at 12.59.00.jpeg",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/3d500ad39cb8440fb0dede86b5601861.jpg"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/b8cce4f15b87405db4ff7e5e140e89d2.jpg",
+                     "alt":  "estec eletrica.jpg",
+                     "titulo":  "estec eletrica.jpg",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/b8cce4f15b87405db4ff7e5e140e89d2.jpg"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/1de7a4d2d7b44138abfd3f1312bb7bea.jpg",
+                     "alt":  "WhatsApp Image 2026-02-28 at 13.37.19.jpeg",
+                     "titulo":  "WhatsApp Image 2026-02-28 at 13.37.19.jpeg",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/1de7a4d2d7b44138abfd3f1312bb7bea.jpg"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/1de03b617932413c8a1f4eb8dc4614d1.jpg",
+                     "alt":  "WhatsApp Image 2026-02-28 at 12.49.46.jpeg",
+                     "titulo":  "WhatsApp Image 2026-02-28 at 12.49.46.jpeg",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/1de03b617932413c8a1f4eb8dc4614d1.jpg"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/6858171c76a744789ee52a872bad11ad.jpg",
+                     "alt":  "WhatsApp Image 2026-02-28 at 12.48.57.jpeg",
+                     "titulo":  "WhatsApp Image 2026-02-28 at 12.48.57.jpeg",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/6858171c76a744789ee52a872bad11ad.jpg"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/f80f8e847f4c4babbcce467d591ebc48.jpg",
+                     "alt":  "WhatsApp Image 2026-02-28 at 13.05.25.jpeg",
+                     "titulo":  "WhatsApp Image 2026-02-28 at 13.05.25.jpeg",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/f80f8e847f4c4babbcce467d591ebc48.jpg"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/952d5f2384df4db591c1c09aaf421449.jpg",
+                     "alt":  "WhatsApp Image 2026-02-28 at 13.29.38.jpeg",
+                     "titulo":  "WhatsApp Image 2026-02-28 at 13.29.38.jpeg",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/952d5f2384df4db591c1c09aaf421449.jpg"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/45e4dddd041349d2b085ad2745e6e6b8.jpg",
+                     "alt":  "WhatsApp Image 2026-02-28 at 13.06.35.jpeg",
+                     "titulo":  "WhatsApp Image 2026-02-28 at 13.06.35.jpeg",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/45e4dddd041349d2b085ad2745e6e6b8.jpg"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/110c3c0f0e834569b4ac92d97dddc2dd.jpg",
+                     "alt":  "WhatsApp Image 2026-02-28 at 13.21.06.jpeg",
+                     "titulo":  "WhatsApp Image 2026-02-28 at 13.21.06.jpeg",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/110c3c0f0e834569b4ac92d97dddc2dd.jpg"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/7e73997be46a461ca38d4a92e1e134b5.jpg",
+                     "alt":  "WhatsApp Image 2026-02-27 at 18.01.57.jpeg",
+                     "titulo":  "WhatsApp Image 2026-02-27 at 18.01.57.jpeg",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/7e73997be46a461ca38d4a92e1e134b5.jpg"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/d06b72696adb48fc8e6f5321769032bb.jpg",
+                     "alt":  "WhatsApp Image 2026-02-28 at 13.15.04.jpeg",
+                     "titulo":  "WhatsApp Image 2026-02-28 at 13.15.04.jpeg",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/d06b72696adb48fc8e6f5321769032bb.jpg"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/e47bf74cef6040d6ad39688f6e1ea7a2.jpg",
+                     "alt":  "instalação de câmeras sdtec.JPG",
+                     "titulo":  "instalação de câmeras sdtec.JPG",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/e47bf74cef6040d6ad39688f6e1ea7a2.jpg"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/252d92e6f0f64a2b939428c77ce19ffc.jpg",
+                     "alt":  "",
+                     "titulo":  "",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/252d92e6f0f64a2b939428c77ce19ffc.jpg"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/c880472059f74f84b5fe4652d646192a.png",
+                     "alt":  "camera.png",
+                     "titulo":  "camera.png",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/c880472059f74f84b5fe4652d646192a.png"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/4d4b160d59414348a071ed236a0ae6fe.png",
+                     "alt":  "Speed dome sdtec.png",
+                     "titulo":  "Speed dome sdtec.png",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/4d4b160d59414348a071ed236a0ae6fe.png"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/4eca5674da4640bd84e4db794751d078.png",
+                     "alt":  "facial.png",
+                     "titulo":  "facial.png",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/4eca5674da4640bd84e4db794751d078.png"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/24381a18eddd40789266ed4fa49bac96.png",
+                     "alt":  "motor de portão.png",
+                     "titulo":  "motor de portão.png",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/24381a18eddd40789266ed4fa49bac96.png"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/d83d51127d38426aabe289bf9032f176.png",
+                     "alt":  "2.8.png",
+                     "titulo":  "2.8.png",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/d83d51127d38426aabe289bf9032f176.png"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/f2b227d4b63b45ef8d687cedca1dc878.png",
+                     "alt":  "SDTEC - LOGO 3D - SEM FUNDO.png",
+                     "titulo":  "SDTEC - LOGO 3D - SEM FUNDO.png",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/f2b227d4b63b45ef8d687cedca1dc878.png"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/34b0254b400d452f8901513e9e21cbf0.jpg",
+                     "alt":  "",
+                     "titulo":  "",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/34b0254b400d452f8901513e9e21cbf0.jpg"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/6b599c7d833642378f68779223d4f04a.jpg",
+                     "alt":  "Imagem de fundo do site original",
+                     "titulo":  "",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/6b599c7d833642378f68779223d4f04a.jpg"
+                 },
+                 {
+                     "arquivo":  "assets/media/home/4c4441738cda41daa5e4e1d8a0c15845.jpg",
+                     "alt":  "Imagem de fundo do site original",
+                     "titulo":  "",
+                     "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/4c4441738cda41daa5e4e1d8a0c15845.jpg"
+                 }
+             ],
+    "servicos":  [
+                     {
+                         "arquivo":  "assets/media/servicos/c14fc91edde34065a9aabb85bbf314c0.png",
+                         "alt":  "SDTEC - LOGO 3D - SEM FUNDO.png",
+                         "titulo":  "SDTEC - LOGO 3D - SEM FUNDO.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/c14fc91edde34065a9aabb85bbf314c0.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/servicos/ebf176bfb3574ea8a64d7859dd77e6f1.jpg",
+                         "alt":  "instalação de câmeras sdtec.jpeg",
+                         "titulo":  "instalação de câmeras sdtec.jpeg",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/ebf176bfb3574ea8a64d7859dd77e6f1.jpg"
+                     },
+                     {
+                         "arquivo":  "assets/media/servicos/780e9c9c0840461481bc33010df8f3f3.png",
+                         "alt":  "acesso sdtec cond 1.png",
+                         "titulo":  "acesso sdtec cond 1.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/780e9c9c0840461481bc33010df8f3f3.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/servicos/feb64c8864634aaa99786262994f272f.jpg",
+                         "alt":  "Controle de acesso Facial sdtec.jpeg",
+                         "titulo":  "Controle de acesso Facial sdtec.jpeg",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/feb64c8864634aaa99786262994f272f.jpg"
+                     },
+                     {
+                         "arquivo":  "assets/media/servicos/5bd40d6f82034fbc9b5e3750a010cd43.png",
+                         "alt":  "Cabo estruturado serviço.png",
+                         "titulo":  "Cabo estruturado serviço.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/5bd40d6f82034fbc9b5e3750a010cd43.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/servicos/f2b227d4b63b45ef8d687cedca1dc878.png",
+                         "alt":  "SDTEC - LOGO 3D - SEM FUNDO.png",
+                         "titulo":  "SDTEC - LOGO 3D - SEM FUNDO.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/f2b227d4b63b45ef8d687cedca1dc878.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/servicos/34b0254b400d452f8901513e9e21cbf0.jpg",
+                         "alt":  "",
+                         "titulo":  "",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/34b0254b400d452f8901513e9e21cbf0.jpg"
+                     },
+                     {
+                         "arquivo":  "assets/media/servicos/4c4441738cda41daa5e4e1d8a0c15845.jpg",
+                         "alt":  "Imagem de fundo do site original",
+                         "titulo":  "",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/4c4441738cda41daa5e4e1d8a0c15845.jpg"
+                     }
+                 ],
+    "clientes":  [
+                     {
+                         "arquivo":  "assets/media/clientes/c14fc91edde34065a9aabb85bbf314c0.png",
+                         "alt":  "SDTEC - LOGO 3D - SEM FUNDO.png",
+                         "titulo":  "SDTEC - LOGO 3D - SEM FUNDO.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/c14fc91edde34065a9aabb85bbf314c0.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/63144e1873654abdabb2f2d27efcb557.png",
+                         "alt":  "air liquide - cliente sdtec.png",
+                         "titulo":  "air liquide - cliente sdtec.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/63144e1873654abdabb2f2d27efcb557.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/338cf807996a414fb134c6f89c4e8189.png",
+                         "alt":  "mil fontes.png",
+                         "titulo":  "mil fontes.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/338cf807996a414fb134c6f89c4e8189.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/fe65872c889d418b85e35270bccaee56.png",
+                         "alt":  "MAster frios cliente.png",
+                         "titulo":  "MAster frios cliente.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/fe65872c889d418b85e35270bccaee56.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/c238433a0729466cb766e5ee3f7c94a7.png",
+                         "alt":  "cliente lavoro brasil.png",
+                         "titulo":  "cliente lavoro brasil.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/c238433a0729466cb766e5ee3f7c94a7.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/4dc5b518a8254f29bbb32a3a7b8352d4.png",
+                         "alt":  "Staummaq cliente.png",
+                         "titulo":  "Staummaq cliente.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/4dc5b518a8254f29bbb32a3a7b8352d4.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/cdacca75ca004ab7a6b5303265fd88f4.png",
+                         "alt":  "cliente incenor.png",
+                         "titulo":  "cliente incenor.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/cdacca75ca004ab7a6b5303265fd88f4.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/4848e6c949c641afb36f05580c28a5a9.png",
+                         "alt":  "cliente nepomuceno.png",
+                         "titulo":  "cliente nepomuceno.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/4848e6c949c641afb36f05580c28a5a9.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/389050132f104fdfa3567b67420d2785.png",
+                         "alt":  "",
+                         "titulo":  "",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/389050132f104fdfa3567b67420d2785.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/5db255a412884ab7b6e2eb1379cdcc77.png",
+                         "alt":  "cliente mec.png",
+                         "titulo":  "cliente mec.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/5db255a412884ab7b6e2eb1379cdcc77.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/6d0283b9607d4a38b009f54d40bb6a0d.png",
+                         "alt":  "cliente plastech.png",
+                         "titulo":  "cliente plastech.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/6d0283b9607d4a38b009f54d40bb6a0d.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/0f5f6ba0f11c45a1b7d782f2ef956946.png",
+                         "alt":  "cliente patio leilo.png",
+                         "titulo":  "cliente patio leilo.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/0f5f6ba0f11c45a1b7d782f2ef956946.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/9dfc54278c7041899f66d8a6f4cc5ee4.png",
+                         "alt":  "cliente mma.png",
+                         "titulo":  "cliente mma.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/9dfc54278c7041899f66d8a6f4cc5ee4.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/750721ff03054a18bd89313df8501674.png",
+                         "alt":  "cliente varejão.png",
+                         "titulo":  "cliente varejão.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/750721ff03054a18bd89313df8501674.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/7d5b61eadae94de2ade40a9b5aacb67d.jpg",
+                         "alt":  "cliente ortosono.jpeg",
+                         "titulo":  "cliente ortosono.jpeg",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/7d5b61eadae94de2ade40a9b5aacb67d.jpg"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/8a0d85fb542f41bb897b688a456eca19.jpg",
+                         "alt":  "Cond Lena.jpg",
+                         "titulo":  "Cond Lena.jpg",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/8a0d85fb542f41bb897b688a456eca19.jpg"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/a6a751f7240144fa987285c8adcbbc81.jpg",
+                         "alt":  "cond cap ferrat.jpeg",
+                         "titulo":  "cond cap ferrat.jpeg",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/a6a751f7240144fa987285c8adcbbc81.jpg"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/07b288cd01c343d2a6c26e973a4bc613.png",
+                         "alt":  "cond phileto.png",
+                         "titulo":  "cond phileto.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/07b288cd01c343d2a6c26e973a4bc613.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/c068915aa49747eb8ba1fa6e02176df6.jpg",
+                         "alt":  "cond solar das palmeiras.jpeg",
+                         "titulo":  "cond solar das palmeiras.jpeg",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/c068915aa49747eb8ba1fa6e02176df6.jpg"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/42cda0ef49574a659c82d7c50c2364b8.png",
+                         "alt":  "condominio viladoro.png",
+                         "titulo":  "condominio viladoro.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/42cda0ef49574a659c82d7c50c2364b8.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/67dba943e16942ab97cd34053cdf1f03.jpg",
+                         "alt":  "cond cris - sdtec.jpeg",
+                         "titulo":  "cond cris - sdtec.jpeg",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/67dba943e16942ab97cd34053cdf1f03.jpg"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/ba81a1bbaf3a4082bfba90d0f36911f1.jpg",
+                         "alt":  "Cond Lagoa.jpg",
+                         "titulo":  "Cond Lagoa.jpg",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/ba81a1bbaf3a4082bfba90d0f36911f1.jpg"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/b0c3f22d1e3a47d8a0f213644f9513db.jpg",
+                         "alt":  "cond eugenio.jpg",
+                         "titulo":  "cond eugenio.jpg",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/b0c3f22d1e3a47d8a0f213644f9513db.jpg"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/8036493bb0734fe2930334076116dc33.jpg",
+                         "alt":  "vila do mar cond.jpeg",
+                         "titulo":  "vila do mar cond.jpeg",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/8036493bb0734fe2930334076116dc33.jpg"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/f2b227d4b63b45ef8d687cedca1dc878.png",
+                         "alt":  "SDTEC - LOGO 3D - SEM FUNDO.png",
+                         "titulo":  "SDTEC - LOGO 3D - SEM FUNDO.png",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/f2b227d4b63b45ef8d687cedca1dc878.png"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/34b0254b400d452f8901513e9e21cbf0.jpg",
+                         "alt":  "",
+                         "titulo":  "",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/34b0254b400d452f8901513e9e21cbf0.jpg"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/4c4441738cda41daa5e4e1d8a0c15845.jpg",
+                         "alt":  "Imagem de fundo do site original",
+                         "titulo":  "",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/4c4441738cda41daa5e4e1d8a0c15845.jpg"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/6b599c7d833642378f68779223d4f04a.jpg",
+                         "alt":  "Imagem de fundo do site original",
+                         "titulo":  "",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/6b599c7d833642378f68779223d4f04a.jpg"
+                     },
+                     {
+                         "arquivo":  "assets/media/clientes/6b599c7d833642378f68779223d4f04a.jpg",
+                         "alt":  "Imagem de fundo do site original",
+                         "titulo":  "",
+                         "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/6b599c7d833642378f68779223d4f04a.jpg"
+                     }
+                 ],
+    "contato":  [
+                    {
+                        "arquivo":  "assets/media/contato/c14fc91edde34065a9aabb85bbf314c0.png",
+                        "alt":  "SDTEC - LOGO 3D - SEM FUNDO.png",
+                        "titulo":  "SDTEC - LOGO 3D - SEM FUNDO.png",
+                        "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/c14fc91edde34065a9aabb85bbf314c0.png"
+                    },
+                    {
+                        "arquivo":  "assets/media/contato/ce8521cab52846e685d6375c6fc75d3c.jpg",
+                        "alt":  "Shoeroom sdtec novo.jpg",
+                        "titulo":  "Shoeroom sdtec novo.jpg",
+                        "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/ce8521cab52846e685d6375c6fc75d3c.jpg"
+                    },
+                    {
+                        "arquivo":  "assets/media/contato/f2b227d4b63b45ef8d687cedca1dc878.png",
+                        "alt":  "SDTEC - LOGO 3D - SEM FUNDO.png",
+                        "titulo":  "SDTEC - LOGO 3D - SEM FUNDO.png",
+                        "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/f2b227d4b63b45ef8d687cedca1dc878.png"
+                    },
+                    {
+                        "arquivo":  "assets/media/contato/34b0254b400d452f8901513e9e21cbf0.jpg",
+                        "alt":  "",
+                        "titulo":  "",
+                        "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/34b0254b400d452f8901513e9e21cbf0.jpg"
+                    },
+                    {
+                        "arquivo":  "assets/media/contato/6b599c7d833642378f68779223d4f04a.jpg",
+                        "alt":  "Imagem de fundo do site original",
+                        "titulo":  "",
+                        "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/6b599c7d833642378f68779223d4f04a.jpg"
+                    },
+                    {
+                        "arquivo":  "assets/media/contato/4c4441738cda41daa5e4e1d8a0c15845.jpg",
+                        "alt":  "Imagem de fundo do site original",
+                        "titulo":  "",
+                        "origem":  "https://yata-apix-f8cf5644-74ea-4eaf-93da-0d558c7ba9ff.s3-object.locaweb.com.br/4c4441738cda41daa5e4e1d8a0c15845.jpg"
+                    }
+                ]
+}
